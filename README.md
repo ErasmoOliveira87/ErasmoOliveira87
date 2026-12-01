@@ -39,7 +39,7 @@
 - 🧠 Especialista em **Swift Concurrency (async/await)**, **UIKit**, **SwiftUI** e **MVVM**
 - 🏗️ Experiência sólida em **arquitetura de software**, **APIs**, **CI/CD** e **metodologias ágeis**
 - 🌎 Buscando oportunidades em empresas americanas e posições remotas internacionais
-- 🎮 Projeto pessoal: **likeADoom**, jogo iOS de exploração de masmorras
+- 🎮 Desenvolvedor casual de games
 
 ---
 
