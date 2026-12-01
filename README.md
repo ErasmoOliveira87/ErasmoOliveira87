@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=200&section=header&text=Erasmo%20Oliveira&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20iOS%20%26%20Mobile%20%E2%80%A2%209%2B%20anos%20de%20experi%C3%AAncia&descAlignY=60&descSize=18" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1F2937&height=200&section=header&text=Erasmo%20Oliveira&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20iOS%20%26%20Mobile&descAlignY=60&descSize=18" alt="Banner" />
 
 <a href="https://github.com/ErasmoOliveira87">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+eu+sou+o+Erasmo+%F0%9F%91%8B;Desenvolvedor+iOS+%26+Mobile+h%C3%A1+9%2B+anos;Swift+%7C+SwiftUI+%7C+UIKit+%7C+Concurrency;Aberto+a+oportunidades+remotas+internacionais" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+eu+sou+o+Erasmo+%F0%9F%91%8B" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -35,11 +35,11 @@
 ## 👨‍💻 Sobre mim
 
 - 📍 Mogi Mirim, SP, Brasil 🇧🇷
-- 📱 **9+ anos** construindo apps iOS e soluções mobile em produção
+- 📱 Construindo apps iOS e soluções mobile em produção
 - 🧠 Especialista em **Swift Concurrency (async/await)**, **UIKit**, **SwiftUI** e **MVVM**
 - 🏗️ Experiência sólida em **arquitetura de software**, **APIs**, **CI/CD** e **metodologias ágeis**
 - 🌎 Buscando oportunidades em empresas americanas e posições remotas internacionais
-- 🎮 Projeto pessoal: **likeADoom**, jogo iOS de exploração de masmorras (Swift/Metal)
+- 🎮 Projeto pessoal: **likeADoom**, jogo iOS de exploração de masmorras
 
 ---
 
@@ -51,12 +51,10 @@
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Metal](https://img.shields.io/badge/Metal-8E8E93?style=for-the-badge&logo=apple&logoColor=white)
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
